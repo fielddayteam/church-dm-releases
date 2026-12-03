@@ -1,41 +1,41 @@
 {
-    "generated": "2026-12-03T18:18:03+00:00",
-    "tag": "v2026.12.03.4",
+    "generated": "2026-12-03T18:55:23+00:00",
+    "tag": "v2026.12.03.5",
     "plugins": {
         "church-dm": {
-            "version": "1.18.0",
+            "version": "1.18.1",
             "requires": "6.5",
             "requires_php": "7.4",
             "tested": "6.8",
-            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.4/church-dm.zip"
+            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.5/church-dm.zip"
         },
         "church-dm-for-planning-center": {
             "version": "1.9.0",
             "requires": "6.5",
             "requires_php": "7.4",
             "tested": "6.8",
-            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.4/church-dm-for-planning-center.zip"
+            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.5/church-dm-for-planning-center.zip"
         },
         "church-dm-for-elementor": {
             "version": "1.3.0",
             "requires": "6.5",
             "requires_php": "7.4",
             "tested": "6.8",
-            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.4/church-dm-for-elementor.zip"
+            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.5/church-dm-for-elementor.zip"
         },
         "church-dm-for-turnstile": {
             "version": "1.0.0",
             "requires": "6.5",
             "requires_php": "7.4",
             "tested": "6.8",
-            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.4/church-dm-for-turnstile.zip"
+            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.5/church-dm-for-turnstile.zip"
         },
         "church-dm-app-sync": {
             "version": "1.5.0",
             "requires": "6.5",
             "requires_php": "7.4",
             "tested": "6.8",
-            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.4/church-dm-app-sync.zip"
+            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.5/church-dm-app-sync.zip"
         }
     },
     "themes": {
@@ -44,7 +44,7 @@
             "requires": "6.5",
             "requires_php": "7.4",
             "tested": "6.8",
-            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.4/church-dm-theme.zip"
+            "download": "https://github.com/fielddayteam/church-dm-releases/releases/download/v2026.12.03.5/church-dm-theme.zip"
         }
     }
 }
